@@ -1,10 +1,14 @@
-! name: Block Poe Fandom
-! description: Deletes Path of Exile and Path of Exile 2 Fandom/Fextralife sites from Brave Search
+! name: Block Path of exile (1 and 2) fandom and fextralife
+! description: Deletes Path of Exile and Path of Exile 2 Fandom/Fextralife sites from Brave Search, boosts poedb and poewiki
 ! public: true
-! author: AC
-! avatar: #ff4444
+! author: Fact
+! avatar: #aa0e0e
 
 $discard,site=pathofexile.fandom.com
 $discard,site=pathofexile.gamepedia.com
 $discard,site=path-of-exile-2.fandom.com
 $discard,site=pathofexile2.wiki.fextralife.com
+$boost=10,site=poe2wiki.net
+$boost=9,site=poe2db.tw/us
+$boost=10,site=poewiki.net
+$boost=9,site=poewiki.netpoedb.tw
