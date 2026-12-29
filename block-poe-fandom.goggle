@@ -9,6 +9,6 @@ $discard,site=pathofexile.gamepedia.com
 $discard,site=path-of-exile-2.fandom.com
 $discard,site=pathofexile2.wiki.fextralife.com
 $boost=10,site=poe2wiki.net
-$boost=9,site=poe2db.tw/us
+$boost=9,site=poe2db.tw
 $boost=10,site=poewiki.net
 $boost=9,site=poewiki.netpoedb.tw
